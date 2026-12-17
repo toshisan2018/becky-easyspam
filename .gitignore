@@ -1,0 +1,7 @@
+/dist/
+/test-output/
+/tools/
+/sdk/
+*.zip
+*.pdb
+*.lib

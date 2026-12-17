@@ -1,0 +1,9 @@
+EXPORTS
+    BKA_RegisterCommand
+    BKA_GetDataFolder
+    BKA_GetCurrentMailBox
+    BKA_GetCurrentFolder
+    BKA_GetNextMail
+    BKA_GetSource
+    BKA_Free
+    BKA_MoveMessages

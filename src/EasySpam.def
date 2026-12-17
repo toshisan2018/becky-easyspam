@@ -1,0 +1,7 @@
+LIBRARY EasySpam
+EXPORTS
+    BKC_OnStart
+    BKC_OnMenuInit
+    BKC_OnBeforeFilter2
+    BKC_OnPlugInSetup
+    BKC_OnPlugInInfo
