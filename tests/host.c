@@ -36,7 +36,7 @@ int main(int argc,char **argv) {
     if(!start || !filter || !menu || !info) { puts("Missing undecorated SDK callback export");return 4; }
     check(start()==0,"start");
     PI pi; memset(&pi,0,sizeof(pi)); info(&pi);
-    check(pi.name[0] && pi.vendor[0] && !strcmp(pi.version,"0.1.0"),"plugin metadata ABI");
+    check(pi.name[0] && pi.vendor[0] && !strcmp(pi.version,"0.1.1"),"plugin metadata ABI");
     HMENU list=CreatePopupMenu(); menu(NULL,list,1);
     check(GetMenuItemCount(list)==1 && GetMenuItemCount(GetSubMenu(list,0))==2,"list context submenu");
     DestroyMenu(list);
