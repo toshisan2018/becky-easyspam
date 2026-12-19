@@ -158,13 +158,13 @@ __declspec(dllexport) int WINAPI BKC_OnBeforeFilter2(LPCSTR message,LPCSTR box,i
     return 2; /* BKC_FILTER_DONE: subsequent user rules must not move it back. */
 }
 __declspec(dllexport) int WINAPI BKC_OnPlugInSetup(HWND w) {
-    info(w,L"1. 各メールボックスに「迷惑メール」フォルダを作成します。\n2. そのフォルダを選択して右クリックし、移動先に設定します。\n3. メール一覧で対象を選択して右クリック →「かんたん迷惑メール」→ 登録して移動。\n\n複数選択できます。登録はメールボックスごとです。差出人のFromアドレスを大文字小文字を区別せず完全一致で判定します。\n曖昧な差出人・複数のFrom・特殊なアドレスは対象外です。\nPOP受信を想定した試作版です。IMAPの動作と実際のBecky!での動作は未検証です。"); return 1;
+    info(w,L"1. 各メールボックスに「迷惑メール」フォルダを作成します。\n2. そのフォルダを選択して右クリックし、移動先に設定します。\n3. メール一覧で対象を選択して右クリック →「かんたん迷惑メール」→ 登録して移動。\n\n複数選択できます。登録はメールボックスごとです。差出人のFromアドレスを大文字小文字を区別せず完全一致で判定します。\n曖昧な差出人・複数のFrom・特殊なアドレスは対象外です。\nPOP受信を想定した試作版です。IMAPでの動作は未確認です。"); return 1;
 }
 __declspec(dllexport) int WINAPI BKC_OnPlugInInfo(PluginInfo *p) {
     if(!p) return 0;
     memset(p,0,sizeof(*p)); strcpy(p->name,"EasySpam for Becky! (prototype)");
-    strcpy(p->vendor,"Local custom development"); strcpy(p->version,"0.1.0");
-    strcpy(p->description,"Per-mailbox sender blocklist with right-click registration. Prototype; real-host verification pending."); return 0;
+    strcpy(p->vendor,"Local custom development"); strcpy(p->version,"0.1.1");
+    strcpy(p->description,"Per-mailbox sender blocklist with right-click registration. Prototype; IMAP is untested."); return 0;
 }
 BOOL WINAPI DllMain(HINSTANCE module,DWORD reason,LPVOID reserved) {
     (void)module; (void)reserved;
